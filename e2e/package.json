@@ -38,7 +38,7 @@
     "reportportal-client": "5.5.0",
     "shelljs": "0.8.4",
     "start-server-and-test": "1.11.3",
-    "uuid": "8.3.0",
+    "uuid": "14.0.0",
     "yargs": "16.0.3"
   },
   "scripts": {
