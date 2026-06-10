@@ -89,7 +89,7 @@
     "@storybook/addon-links": "5.3.19",
     "@storybook/addon-notes": "5.3.19",
     "@storybook/addons": "5.3.19",
-    "@storybook/react": "5.3.19",
+    "@storybook/react": "10.4.3",
     "@testing-library/jest-dom": "5.11.4",
     "@testing-library/react": "10.4.9",
     "@types/bootstrap": "4.5.0",
